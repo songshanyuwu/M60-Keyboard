@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+._*
+.AppleDouble
+__MACOSX/
+
+# Python
+__pycache__/
+*.py[cod]
+*.mpy
+
+# 本地临时备份
+*.backup.py
+code.backup.py
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
